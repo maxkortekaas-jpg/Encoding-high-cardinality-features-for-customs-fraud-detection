@@ -1,0 +1,53 @@
+setup,A,B,bucket,only A misses,only B misses,McNemar p,p Bonferroni,significant (Bonferroni)
+all,frequency,label,unseen,0,3,0.25,1.0,False
+all,frequency,label,rare (1-20),51,60,0.4478061321437484,1.0,False
+all,frequency,label,medium (21-100),69,94,0.05979891362711234,1.0,False
+all,frequency,label,frequent (>100),57,95,0.0025735692598787448,0.11838418595442227,False
+all,target,label,unseen,0,0,,,False
+all,target,label,rare (1-20),50,111,1.7203857648626572e-06,7.913774518368223e-05,True
+all,target,label,medium (21-100),128,79,0.000807806798096216,0.03715911271242593,True
+all,target,label,frequent (>100),117,48,7.834135206720721e-08,3.603702195091532e-06,True
+all,HS_hier,label,unseen,0,0,,,False
+all,HS_hier,label,rare (1-20),50,86,0.0025587348996300033,0.11770180538298015,False
+all,HS_hier,label,medium (21-100),130,78,0.0003810436027483333,0.01752800572642333,True
+all,HS_hier,label,frequent (>100),144,41,1.2566577633860153e-14,5.780625711575671e-13,True
+all,combos_target,label,unseen,0,0,,,False
+all,combos_target,label,rare (1-20),21,122,1.6486511560052312e-18,7.583795317624063e-17,True
+all,combos_target,label,medium (21-100),63,137,1.7903211442481548e-07,8.235477263541513e-06,True
+all,combos_target,label,frequent (>100),99,73,0.05630366806880822,1.0,False
+all,catboost_native,label,unseen,0,1,1.0,1.0,False
+all,catboost_native,label,rare (1-20),17,139,5.437186265830893e-25,2.5011056822822108e-23,True
+all,catboost_native,label,medium (21-100),33,177,5.18165465755079e-25,2.3835611424733636e-23,True
+all,catboost_native,label,frequent (>100),67,99,0.015868784059188713,0.7299640667226808,False
+all,emb_separate,label,unseen,0,3,0.25,1.0,False
+all,emb_separate,label,rare (1-20),40,98,8.536575781113884e-07,3.926824859312387e-05,True
+all,emb_separate,label,medium (21-100),78,98,0.15188924140346785,1.0,False
+all,emb_separate,label,frequent (>100),109,60,0.0002023977437544912,0.009310296212706595,True
+all,logreg_onehot,label,unseen,0,1,1.0,1.0,False
+all,logreg_onehot,label,rare (1-20),104,74,0.029445975067516457,1.0,False
+all,logreg_onehot,label,medium (21-100),208,69,2.29109708401386e-17,1.0539046586463756e-15,True
+all,logreg_onehot,label,frequent (>100),230,67,4.462707718628315e-22,2.052845550569025e-20,True
+no_ids,target,label,unseen,0,1,1.0,1.0,False
+no_ids,target,label,rare (1-20),59,51,0.5046848075879908,1.0,False
+no_ids,target,label,medium (21-100),125,29,2.1040062766468492e-15,9.678428872575507e-14,True
+no_ids,target,label,frequent (>100),131,28,3.95115571518427e-17,1.8175316289847643e-15,True
+no_ids,HS4_label,label,unseen,0,0,,,False
+no_ids,HS4_label,label,rare (1-20),20,17,0.7428293587290682,1.0,False
+no_ids,HS4_label,label,medium (21-100),24,10,0.024306510109454393,1.0,False
+no_ids,HS4_label,label,frequent (>100),25,10,0.016673847800120715,0.7669969988055528,False
+no_ids,combos_target,label,unseen,0,0,,,False
+no_ids,combos_target,label,rare (1-20),24,55,0.0006393977673643526,0.02941229729876022,True
+no_ids,combos_target,label,medium (21-100),66,62,0.7910074494028783,1.0,False
+no_ids,combos_target,label,frequent (>100),119,34,2.9629797823733036e-12,1.3629706998917196e-10,True
+no_ids,catboost_native,label,unseen,0,1,1.0,1.0,False
+no_ids,catboost_native,label,rare (1-20),18,65,2.1054542433593656e-07,9.685089519453082e-06,True
+no_ids,catboost_native,label,medium (21-100),31,90,7.480237585894541e-08,3.440909289511489e-06,True
+no_ids,catboost_native,label,frequent (>100),78,51,0.021702953562836337,0.9983358638904715,False
+no_ids,emb_joint,label,unseen,0,2,0.5,1.0,False
+no_ids,emb_joint,label,rare (1-20),15,65,1.411466840981396e-08,6.492747468514421e-07,True
+no_ids,emb_joint,label,medium (21-100),22,82,2.5683019697996157e-09,1.1814189061078233e-07,True
+no_ids,emb_joint,label,frequent (>100),28,62,0.0004379221966341338,0.020144421045170155,True
+no_ids,logreg_onehot,label,unseen,0,0,,,False
+no_ids,logreg_onehot,label,rare (1-20),98,44,6.816420224128755e-06,0.0003135553303099227,True
+no_ids,logreg_onehot,label,medium (21-100),237,36,1.8759843244424248e-37,8.629527892435154e-36,True
+no_ids,logreg_onehot,label,frequent (>100),302,43,4.6817984269207135e-49,2.1536272763835283e-47,True

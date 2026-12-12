@@ -1,0 +1,16 @@
+setup,part,config,role,validation AUPRC (mean over folds),test AUPRC,sd over seeds,test AUPRC (seed-averaged),CI low,CI high,AUROC,Prec@5%,Prec@10%,Lift@5%,Lift@10%,trees
+all,RQ1,catboost_native,best model-native,0.783,0.842,0.007,0.845,0.832,0.858,0.93,0.996,0.975,4.604,4.507,2247.667
+all,RQ2.3,combos_target,best combinations,0.689,0.744,0.004,0.752,0.733,0.769,0.887,0.962,0.884,4.444,4.086,338.333
+all,EMB,emb_separate,best learned,0.565,0.648,0.004,0.674,0.653,0.695,0.836,0.892,0.776,4.122,3.587,404.667
+all,RQ2.1,frequency,best target-agnostic,0.559,0.66,0.006,0.674,0.652,0.695,0.847,0.867,0.785,4.009,3.627,901.333
+all,RQ2.1,target,best target-based,0.535,0.587,0.011,0.601,0.577,0.623,0.81,0.831,0.705,3.839,3.257,422.333
+all,RQ2.1,label,reference,0.499,0.602,0.007,0.619,0.595,0.641,0.818,0.809,0.725,3.737,3.35,731.0
+all,RQ2.2,HS_hier,best hierarchy,0.492,0.537,0.004,0.55,0.526,0.574,0.786,0.763,0.638,3.527,2.949,349.333
+all,RQ1,logreg_onehot,reference,0.373,0.393,,0.393,0.372,0.416,0.706,0.548,0.462,2.534,2.134,
+no_ids,EMB,emb_joint,best learned,0.811,0.882,0.003,0.887,0.875,0.898,0.941,0.993,0.978,4.589,4.52,1149.667
+no_ids,RQ1,catboost_native,best model-native,0.791,0.859,0.01,0.865,0.852,0.877,0.937,0.995,0.982,4.6,4.538,3964.0
+no_ids,RQ2.3,combos_target,best combinations,0.708,0.769,0.007,0.778,0.76,0.795,0.899,0.956,0.899,4.419,4.157,436.667
+no_ids,RQ2.1,label,best target-agnostic,0.695,0.797,0.003,0.804,0.787,0.82,0.903,0.963,0.923,4.451,4.264,1861.333
+no_ids,RQ2.2,HS4_label,best hierarchy,0.686,0.78,0.006,0.788,0.77,0.805,0.898,0.949,0.909,4.386,4.199,1784.667
+no_ids,RQ2.1,target,best target-based,0.582,0.655,0.011,0.672,0.65,0.694,0.843,0.885,0.782,4.089,3.615,768.0
+no_ids,RQ1,logreg_onehot,reference,0.437,0.455,,0.455,0.431,0.479,0.739,0.649,0.547,3.001,2.526,
